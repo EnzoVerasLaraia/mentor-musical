@@ -271,9 +271,7 @@ h2 { font-size: var(--t-h2); }
 
 /* Joel */
 .joel-sec { background: var(--noite); padding-bottom: var(--respiro); }
-.joel-foto { position: relative; height: clamp(320px, 62vw, 860px); overflow: clip; }
-.joel-foto img { width: 100%; height: 112%; object-fit: cover; object-position: 50% 30%; }
-.joel-foto figcaption { position: absolute; left: var(--margem); bottom: 20px; padding: 8px 16px; background: var(--noite); border-radius: 999px; font-size: .9375rem; font-weight: 500; }
+.joel-banner img { width: 100%; height: max(16.5625vw, min(168px, 43vw - 19px)); object-fit: cover; object-position: 50% 50%; }
 .joel-grade { max-width: 1400px; margin: auto; padding: clamp(56px, 8vw, 112px) var(--margem) 0; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(28px, 6vw, 96px); }
 .joel-texto { color: var(--nevoa); }
 .joel-texto > p { font-size: clamp(1.125rem, 1rem + .6vw, 1.4375rem); line-height: 1.5; color: var(--branco); }

@@ -405,7 +405,6 @@
   // Notas pousam na pauta
   gsap.from('.alunos-pauta li a', { y: -140, opacity: 0, duration: 0.9, ease: 'bounce.out', stagger: 0.12, scrollTrigger: { trigger: '.alunos-pauta', start: 'top 72%', once: true },
     onComplete: () => { if (!lado.hidden && fila.scrollLeft < 4) gsap.fromTo('.alunos-pauta li', { x: 0 }, { x: -34, duration: 0.45, ease: 'power2.out', yoyo: true, repeat: 1, clearProps: 'transform' }); } });
-  gsap.fromTo('.joel-foto img', { yPercent: 0 }, { yPercent: -10, ease: 'none', scrollTrigger: { trigger: '.joel-foto', start: 'top bottom', end: 'bottom top', scrub: true } });
   gsap.fromTo('.final-disco', { yPercent: 34, scale: 0.7 }, { yPercent: 0, scale: 1, ease: 'none', scrollTrigger: { trigger: '.final', start: 'top bottom', end: 'top 25%', scrub: true } });
   gsap.fromTo('.final-texto', { opacity: 0 }, { opacity: 1, ease: 'none', scrollTrigger: { trigger: '.final', start: 'top 48%', end: 'top 26%', scrub: true } });
   ScrollTrigger.create({ trigger: '.final', start: 'top 35%', once: true, onEnter: () => { vozes[1].medir(); vozes[1].onda(); } });
